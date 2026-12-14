@@ -38,7 +38,7 @@ int main(int argc, char * argv[])
 
   // read mesh, skeleton and weights
   read_model_and_rig_from_json(
-    argc>1?argv[1]:"../data/robot-arm.json",
+    argc>1?argv[1]:"../data/ikea-lamp.json",
     V,F,skeleton,W,
     fk_anim,b);
   // If not provided use last bone;
@@ -173,10 +173,17 @@ int main(int argc, char * argv[])
         anim_t += now - anim_last_t;
         anim_last_t = now;
       }
-      // Robot-arm
-      for(int b = 0;b<skeleton.size();b++)
+      // Jellyfish tentacle motion
+      for(int b = 0; b < skeleton.size(); b++)
       {
-        skeleton[b].xzx = catmull_rom_interpolation( fk_anim[b],anim_t);
+          skeleton[b].xzx(0) =
+              0.3 * sin(anim_t * 2.0 + b * 0.5);
+
+          skeleton[b].xzx(1) =
+              0.15 * sin(anim_t * 1.5 + b * 0.3);
+
+          skeleton[b].xzx(2) =
+              0.1 * cos(anim_t * 2.5 + b * 0.4);
       }
     }
     update();

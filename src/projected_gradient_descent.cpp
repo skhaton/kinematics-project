@@ -10,5 +10,14 @@ void projected_gradient_descent(
 {
   /////////////////////////////////////////////////////////////////////////////
   // Add your code here
+
+	for (int i = 0; i < max_iters; i++){ //loop through max_iters 
+		Eigen::VectorXd d = -grad_f(z); //What direction should we move to get less error?  
+		double new_step = line_search(f, proj_z, z, d, 10000); //Calculate the step  
+		z = z + new_step * d; //New position 
+		proj_z(z);//is angle within limit?
+	}
+
+
   /////////////////////////////////////////////////////////////////////////////
 }
