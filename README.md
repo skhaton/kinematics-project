@@ -25,13 +25,6 @@ https://github.com/user-attachments/assets/406de435-0c51-41e9-afd7-799e8434e096
 https://github.com/user-attachments/assets/c27e4bac-c483-4b46-959b-cfe0cbdd5907
 
 
-
-### Knight Animation
-
-
-
-
-
 ## Concepts & Techniques
 
 - **Forward Kinematics:** Calculating joint positions and transformations through a skeleton.
