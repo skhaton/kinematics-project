@@ -1,53 +1,54 @@
-# Computer Graphics: Kinematics
 
-**Course:** COMS 4160 – Computer Graphics  
-**Project:** Kinematics  
+# 🦴 Computer Graphics: Kinematics
+
 **Language:** C++
 
-## Overview
+## 💡 Overview
 
-This project explores character animation and motion through computer graphics. I implemented kinematics techniques to control and animate articulated characters, including hands, arms, and a knight.
+This project explores character animation through kinematics. I animated articulated characters, including hands, arms, and a knight, using a skeleton of connected bones to control how each 3D shape moves and bends.
 
-Through this project, I explored how transformations, joint movements, and mathematical methods bring 3D characters to life.
+## 🎬 Project Demos
 
-## Project Demos
+### Hand
 
-### Hand Animation
-
-
-https://github.com/user-attachments/assets/406de435-0c51-41e9-afd7-799e8434e096
+<img width="520" height="604" alt="kinematics-demo-3" src="https://github.com/user-attachments/assets/ff48e7bc-9ecd-4eb9-ab4c-a5d01ce26188" />
 
 
+### Arm
 
-### Arm Animation
-
-
-https://github.com/user-attachments/assets/c27e4bac-c483-4b46-959b-cfe0cbdd5907
+<img width="520" height="415" alt="kinematics-demo-2" src="https://github.com/user-attachments/assets/15613265-7693-4fa3-8050-71ec67192698" />
 
 
-## Concepts & Techniques
+### Knight
 
-- **Forward Kinematics:** Calculating joint positions and transformations through a skeleton.
-- **Inverse Kinematics:** Determining joint configurations to reach a desired position.
-- **Keyframe Animation:** Creating smooth motion between key poses.
-- **Catmull-Rom Interpolation:** Generating smooth transitions between animation keyframes.
-- **Linear Blend Skinning:** Deforming a character's mesh as its skeleton moves.
+<img width="600" height="622" alt="kinematics-demo-1" src="https://github.com/user-attachments/assets/b9153e63-2fcc-46cb-b9e1-de08af513498" />
 
-## Technologies
+
+## ✨ Concepts and Techniques
+
+- **Forward Kinematics:** Computes each bone's position by combining its rotation with those of its parent bones.
+- **Keyframe Animation:** Creates motion from poses set at key moments.
+- **Catmull-Rom Interpolation:** Smooths the transitions between keyframes.
+- **Linear Blend Skinning:** Deforms a character's mesh by blending the movement of nearby bones.
+- **Inverse Kinematics:** Solves for the joint angles that move a bone's tip toward a target, using projected gradient descent with line search.
+
+## 🛠️ Technologies
 
 - C++
 - Eigen
 - CMake
 
-## Project Structure
+## 📁 Project Structure
 
-- `src/` – Source code and implementations.
-- `include/` – Header files.
-- `images/` – Project images.
-- `data/` – Project assets and data.
-- `cmake/` – CMake configuration files.
-- `main.cpp` – Main application entry point.
+| Path | Contents |
+| --- | --- |
+| `src/` | Source code and implementations |
+| `include/` | Header files |
+| `images/` | Project images and GIF demos |
+| `data/` | Project assets and data |
+| `cmake/` | CMake configuration files |
+| `main.cpp` | Main application entry point |
 
-## Acknowledgments
+## 🎓 Acknowledgments
 
 Completed as part of COMS 4160 at Columbia University. Built using course-provided starter code and assignment materials.
